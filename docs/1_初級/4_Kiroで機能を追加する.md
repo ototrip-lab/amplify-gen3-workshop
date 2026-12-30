@@ -31,7 +31,7 @@ notes-app のノート一覧に、各ノートの削除ボタンを追加して�
 日本語で回答してください。
 ```
 
-http://localhost:3000 （Codespaces では転送 URL）を再読み込みし、ノートを削除できれば完了です。
+アプリの画面（ローカルの PC は http://localhost:3000 、Codespaces は `https://<Codespace の名前>-3000.app.github.dev`）を再読み込みし、ノートを削除できれば完了です。
 
 > [!TIP]
 >
