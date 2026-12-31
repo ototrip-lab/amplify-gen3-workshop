@@ -7,6 +7,13 @@
       "moby": false
     }
   },
+  "forwardPorts": [3000, 3001, 54323, 8025],
+  "portsAttributes": {
+    "3000": { "label": "アプリ (Next.js)", "onAutoForward": "notify" },
+    "3001": { "label": "ローカルバックエンド", "onAutoForward": "silent" },
+    "54323": { "label": "ローカルコンソール", "onAutoForward": "silent" },
+    "8025": { "label": "メール (Mailpit)", "onAutoForward": "silent" }
+  },
   "customizations": {
     "vscode": {
       "extensions": ["esbenp.prettier-vscode"],
